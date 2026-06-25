@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "737474469419",
+    "project_id": "cado-48bed",
+    "storage_bucket": "cado-48bed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:737474469419:android:111921e41622801b6c546e",
+        "android_client_info": {
+          "package_name": "com.cado.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhJTPz13zaSPc95ffT8lCJ2-c7xTvpCf4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
